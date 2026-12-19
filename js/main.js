@@ -130,3 +130,8 @@ document.getElementById('compartilhar').addEventListener('click', async () => {
         alert('Link copiado!');
     }
 });
+
+// Instagram (demonstração, sem perfil real)
+document.getElementById('instagram').addEventListener('click', () => {
+    alert('Demonstração — num site real, este botão abriria o Instagram do salão.');
+});

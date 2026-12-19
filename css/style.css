@@ -277,3 +277,18 @@ body {
     .btn-whatsapp { width: 52px; height: 52px; right: 14px; bottom: 14px; }
     .btn-compartilhar { width: 42px; height: 42px; right: 19px; bottom: 76px; }
 }
+
+/* Instagram no rodapé */
+.instagram {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    font: inherit;
+    font-weight: bold;
+    color: var(--destaque);
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.instagram:hover { color: var(--texto); }
