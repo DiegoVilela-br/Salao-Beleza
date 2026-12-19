@@ -209,3 +209,19 @@ body {
     cursor: pointer;
 }
 .btn-rota { margin-top: 18px; }
+
+/* Avaliações */
+.grade-avaliacoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+}
+.avaliacao {
+    background-color: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    padding: 24px 20px;
+}
+.estrelas { color: var(--destaque); letter-spacing: 3px; margin-bottom: 10px; }
+.autora { margin-top: 14px; font-weight: bold; }
+.nota-ilustrativa { margin-top: 16px; color: var(--texto-suave); font-size: 0.88rem; }
