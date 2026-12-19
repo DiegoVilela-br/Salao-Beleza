@@ -95,3 +95,23 @@ document.getElementById('mapa-acordar').addEventListener('click', function () {
     document.getElementById('mapa-caixa').classList.add('acordado');
     this.remove();
 });
+
+// Botão flutuante de WhatsApp (demonstração, sem número real)
+document.getElementById('whatsapp').addEventListener('click', () => {
+    alert('Demonstração — num site real, este botão abriria o WhatsApp do salão.');
+});
+
+// Botão de compartilhar
+document.getElementById('compartilhar').addEventListener('click', async () => {
+    const dados = {
+        title: 'Lume Estética',
+        text: 'Cabelo, unhas e estética em Carapicuíba. Agende seu horário!',
+        url: location.href
+    };
+    if (navigator.share) {
+        try { await navigator.share(dados); } catch (e) { /* pessoa cancelou */ }
+    } else {
+        await navigator.clipboard.writeText(dados.url);
+        alert('Link copiado!');
+    }
+});

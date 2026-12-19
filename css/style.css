@@ -225,3 +225,33 @@ body {
 .estrelas { color: var(--destaque); letter-spacing: 3px; margin-bottom: 10px; }
 .autora { margin-top: 14px; font-weight: bold; }
 .nota-ilustrativa { margin-top: 16px; color: var(--texto-suave); font-size: 0.88rem; }
+
+/* Botões flutuantes */
+.btn-whatsapp, .btn-compartilhar {
+    position: fixed;
+    right: 18px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 18px rgba(61, 44, 41, 0.28);
+    z-index: 20;
+}
+.btn-whatsapp {
+    bottom: 18px;
+    width: 58px;
+    height: 58px;
+    background-color: #25d366;
+}
+.btn-compartilhar {
+    bottom: 88px;
+    width: 46px;
+    height: 46px;
+    background-color: var(--superficie);
+    color: var(--destaque);
+    font-size: 1.15rem;
+    font-weight: bold;
+}
+.rodape { padding-bottom: 96px; }
