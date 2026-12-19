@@ -21,6 +21,7 @@ const botaoContinuar = document.getElementById('continuar');
 const campoDia = document.getElementById('dia');
 const campoNome = document.getElementById('nome');
 const resumo = document.getElementById('resumo');
+campoDia.min = new Date().toISOString().split('T')[0];
 
 function ligarOpcoes(idGrupo, guardar) {
     const botoes = document.querySelectorAll('#' + idGrupo + ' .opcao');
@@ -59,6 +60,20 @@ botaoContinuar.addEventListener('click', () => {
         alert('Escolha o dia e o horário para continuar.');
         return;
     }
+    if (passoAtual === 2) {
+    const [ano, mes, dia] = campoDia.value.split('-').map(Number);
+    const [hora, minuto] = horarioEscolhido.split(':').map(Number);
+    const quando = new Date(ano, mes - 1, dia, hora, minuto);
+    if (quando.getDay() === 0) {
+        alert('O salão não abre aos domingos. Escolha outro dia.');
+        return;
+    }
+    const limite = new Date(Date.now() + 2 * 60 * 60 * 1000);
+    if (quando < limite) {
+        alert('Agende com pelo menos 2 horas de antecedência, por favor.');
+        return;
+    }
+}
     if (passoAtual === 3) {
         if (!campoNome.value.trim()) {
             alert('Digite seu nome para confirmar.');
