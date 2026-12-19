@@ -76,3 +76,16 @@ botaoContinuar.addEventListener('click', () => {
 });
 
 botaoVoltar.addEventListener('click', () => mostrarPasso(passoAtual - 1));
+
+// Aviso de aberto/fechado conforme o horário do aparelho
+(function () {
+    const agora = new Date();
+    const diaSemana = agora.getDay(); // 0 = domingo, 6 = sábado
+    const hora = agora.getHours() + agora.getMinutes() / 60;
+    let aberto = false;
+    if (diaSemana >= 1 && diaSemana <= 5) aberto = hora >= 9 && hora < 19;
+    if (diaSemana === 6) aberto = hora >= 9 && hora < 17;
+    const status = document.getElementById('status-horario');
+    status.textContent = aberto ? '● Aberto agora' : '● Fechado no momento';
+    status.classList.add(aberto ? 'aberto' : 'fechado');
+})();

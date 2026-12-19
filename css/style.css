@@ -167,3 +167,16 @@ body {
     color: var(--texto);
 }
 .navegacao .btn { border: none; cursor: pointer; font: inherit; margin-left: auto; }
+
+/* Horários */
+.status-horario { font-weight: bold; margin-bottom: 16px; }
+.status-horario.aberto { color: #2e7d4f; }
+.status-horario.fechado { color: #b3261e; }
+.horarios { list-style: none; max-width: 480px; }
+.horarios li {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 4px;
+    border-bottom: 1px solid var(--borda);
+}
