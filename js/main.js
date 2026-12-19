@@ -89,3 +89,9 @@ botaoVoltar.addEventListener('click', () => mostrarPasso(passoAtual - 1));
     status.textContent = aberto ? '● Aberto agora' : '● Fechado no momento';
     status.classList.add(aberto ? 'aberto' : 'fechado');
 })();
+
+// Mapa dorme até tocar, para não prender a rolagem da página
+document.getElementById('mapa-acordar').addEventListener('click', function () {
+    document.getElementById('mapa-caixa').classList.add('acordado');
+    this.remove();
+});
