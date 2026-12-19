@@ -255,3 +255,12 @@ body {
     font-weight: bold;
 }
 .rodape { padding-bottom: 96px; }
+
+/* Cabeçalho fixo não cobre os títulos das seções */
+.secao { scroll-margin-top: 84px; }
+
+@media (max-width: 640px) {
+    .secao { scroll-margin-top: 112px; }
+    .menu { flex-wrap: nowrap; }
+    .menu a { padding: 8px 7px; font-size: 0.92rem; }
+}
