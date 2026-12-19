@@ -114,3 +114,11 @@ body {
     padding: 3px 12px;
     border-radius: 999px;
 }
+
+/* Foto principal do hero */
+.hero {
+    max-width: none;
+    background:
+        linear-gradient(rgba(250, 245, 239, 0.85), rgba(250, 245, 239, 0.62)),
+        url("../assets/images/hero.jpg") center / cover no-repeat;
+}
