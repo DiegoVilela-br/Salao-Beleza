@@ -72,3 +72,45 @@ body {
     .menu { justify-content: center; }
     .menu a { padding: 10px 8px; font-size: 0.95rem; }
 }
+
+/* Cartões de serviços */
+.grade-servicos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+}
+.cartao {
+    background-color: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    position: relative;
+}
+.cartao h3 { font-size: 1.15rem; }
+.cartao p { color: var(--texto-suave); flex: 1; }
+.preco { font-size: 1.4rem; font-weight: bold; color: var(--destaque); }
+.btn-agendar {
+    align-self: flex-start;
+    background-color: var(--rose);
+    color: var(--texto);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 9px 20px;
+    border-radius: 999px;
+}
+.btn-agendar:hover { background-color: var(--destaque); color: #ffffff; }
+.cartao.destaque { border: 2px solid var(--destaque); }
+.selo {
+    position: absolute;
+    top: -12px;
+    right: 16px;
+    background-color: var(--destaque);
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: bold;
+    padding: 3px 12px;
+    border-radius: 999px;
+}
