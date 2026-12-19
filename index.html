@@ -85,6 +85,49 @@
 
         <section id="agendar" class="secao revelar">
             <h2>Agende seu horário</h2>
+            <div class="agendamento">
+    <p class="progresso" id="progresso">Passo 1 de 3</p>
+
+    <div class="passo ativo" data-passo="1">
+        <h3>Qual serviço você quer?</h3>
+        <div class="opcoes" id="opcoes-servico">
+            <button type="button" class="opcao">Corte feminino</button>
+            <button type="button" class="opcao">Escova modelada</button>
+            <button type="button" class="opcao">Coloração completa</button>
+            <button type="button" class="opcao">Mechas / luzes</button>
+            <button type="button" class="opcao">Manicure e pedicure</button>
+            <button type="button" class="opcao">Design de sobrancelhas</button>
+            <button type="button" class="opcao">Limpeza de pele</button>
+            <button type="button" class="opcao">Hidratação capilar</button>
+        </div>
+    </div>
+
+    <div class="passo" data-passo="2">
+        <h3>Qual dia e horário?</h3>
+        <label class="rotulo" for="dia">Dia</label>
+        <input type="date" id="dia">
+        <div class="opcoes" id="opcoes-horario">
+            <button type="button" class="opcao">09:00</button>
+            <button type="button" class="opcao">10:30</button>
+            <button type="button" class="opcao">13:00</button>
+            <button type="button" class="opcao">14:30</button>
+            <button type="button" class="opcao">16:00</button>
+            <button type="button" class="opcao">17:30</button>
+        </div>
+    </div>
+
+    <div class="passo" data-passo="3">
+        <h3>Como é seu nome?</h3>
+        <label class="rotulo" for="nome">Nome</label>
+        <input type="text" id="nome" placeholder="Seu nome">
+        <p class="resumo" id="resumo"></p>
+    </div>
+
+    <div class="navegacao">
+        <button type="button" class="btn-voltar" id="voltar" hidden>Voltar</button>
+        <button type="button" class="btn" id="continuar">Continuar</button>
+    </div>
+</div>
         </section>
 
         <section id="horarios" class="secao revelar">
